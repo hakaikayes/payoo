@@ -4,7 +4,16 @@ document.getElementById("loginButton")
         e.preventDefault()
         const mobileNumber = 01795595656
         const pinNumber = 1029
-        const mobileNumberValue = get.getElementById("mobile-number")
-        const pinNumberValue = get.getElementById(pin - number)
-        if (mobileNumber === mobileNumberValue && pinNumber === pinNumberValue) { console.log("Enter") }
-        else { console.log("chor") } 
+        const mobileNumberValue = document.getElementById("mobile-number").value
+        const mobileNumberValueConverted = parseInt(mobileNumberValue)
+        const pinNumberValue = document.getElementById("pin-number").value
+        const pinNumberValueConverted = parseInt(pinNumberValue)
+
+        if (mobileNumberValueConverted === mobileNumber && pinNumberValueConverted === pinNumber) {
+            window.location.href = "./home.html"
+        }
+        else {
+            alert("Chor Chor Salarputre dhor")
+        }
+
+    })
